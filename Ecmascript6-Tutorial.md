@@ -3,5 +3,5 @@
 * [Tutorial-3](https://jsfiddle.net/rL4o97yL/)(Arrow Function)
 * [Tutorial-4](https://jsfiddle.net/wof7kycg/)(Default Parameter Values)
 * [Tutorial-5](https://jsfiddle.net/k47nuq49/)(Extended Parameter Handling)
-* [Tutorial-5](https://jsfiddle.net/Lmj3zjhw/)(Extended Parameter Handling-Spread Operator)
+* [Tutorial-5a](https://jsfiddle.net/Lmj3zjhw/)(Extended Parameter Handling-Spread Operator)
 
