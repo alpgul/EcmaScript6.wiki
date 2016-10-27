@@ -4,4 +4,5 @@
 * [Tutorial-4](https://jsfiddle.net/wof7kycg/)(Default Parameter Values)
 * [Tutorial-5](https://jsfiddle.net/k47nuq49/)(Extended Parameter Handling)
 * [Tutorial-5a](https://jsfiddle.net/Lmj3zjhw/)(Extended Parameter Handling-Spread Operator)
+* [Tutorial-6](https://jsfiddle.net/9bb13gz0/)(String Interpolation)
 
